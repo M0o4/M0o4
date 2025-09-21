@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @M0o4
 - 👀 I’m interested in Web Development
-- 🌱 I’m currently a Middle Software Engineer
+- 🌱 I’m currently a Software Engineer
 - 📫 How to reach me
 Telegram: https://t.me/reygrau
 
